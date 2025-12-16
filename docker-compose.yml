@@ -1,0 +1,15 @@
+version: '3'
+
+services:
+  ejabberd:
+    image: ejabberd/ecs
+    container_name: xmpp_server
+    environment:
+      - EJABBERD_USER=admin
+      - EJABBERD_PASSWORD=admin
+      - EJABBERD_DOMAIN=localhost
+    ports:
+      - "5222:5222"  # Port pour la communication Client-to-Server (C2S)
+      - "5280:5280"  # Interface Web d'administration
+    volumes:
+      - ./ejabberd_data:/home/ejabberd/database # Persistance des comptes

@@ -1,0 +1,5 @@
+spade==3.3.2        # Framework Multi-Agents XMPP
+torch==2.0.1        # PyTorch (CPU suffira pour commencer)
+torchvision==0.15.2 # Pour télécharger MNIST
+numpy               # Manipulation de matrices
+aiosasl             # Nécessaire pour l'authentification SASL de SPADE
